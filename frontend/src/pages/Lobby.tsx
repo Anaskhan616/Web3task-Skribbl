@@ -82,7 +82,7 @@ const Lobby: React.FC<LobbyProps> = ({ setRoomId, setInGame, setName }) => {
       </div>
 
       <div style={{
-        background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+        background: "linear-gradient(135deg, #85e42d 0%, #0b4180 100%)",
         padding: "25px",
         borderRadius: "15px",
         marginBottom: "20px",
@@ -239,11 +239,11 @@ const Lobby: React.FC<LobbyProps> = ({ setRoomId, setInGame, setName }) => {
       </div>
 
       <div style={{
-        background: "linear-gradient(135deg, #740d16 0%, #f09610 100%)",
+        background: "linear-gradient(135deg, #eea1a7 0%, #b30c5a 100%)",
         padding: "25px",
         borderRadius: "15px",
         color: "white",
-        boxShadow: "0 8px 25px rgba(245, 87, 108, 0.3)"
+        boxShadow: "0 8px 25px rgba(231, 138, 16, 0.3)"
       }}>
         <h3 style={{ marginTop: 0, fontSize: "20px", marginBottom: "10px" }}>
           🚪 Join Existing Room
