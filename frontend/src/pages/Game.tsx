@@ -213,7 +213,7 @@ const Game: React.FC<GameProps> = ({ roomId, name }) => {
               className="confetti"
               style={{
                 left: `${Math.random() * 100}%`,
-                background: ['#ff0', '#f0f', '#0ff', '#f00', '#0f0', '#00f'][Math.floor(Math.random() * 6)],
+                background: ['rgb(252, 252, 29)', 'rgb(126, 224, 13)', 'rgb(15, 110, 173)', 'rgb(187, 20, 238)', 'rgb(19, 194, 19)', 'rgb(25, 100, 211)'][Math.floor(Math.random() * 6)],
                 animationDelay: `${Math.random() * 2}s`,
                 animationDuration: `${2 + Math.random() * 2}s`
               }}
@@ -262,7 +262,7 @@ const Game: React.FC<GameProps> = ({ roomId, name }) => {
           {/* Current Winner Display */}
           {currentWinner && (
             <span style={{ 
-              background: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+              background: "linear-gradient(135deg, #eb2636 0%, #c912a1 100%)",
               color: "white",
               padding: "8px 20px", 
               borderRadius: "25px",
@@ -295,7 +295,7 @@ const Game: React.FC<GameProps> = ({ roomId, name }) => {
             onClick={copyRoomId}
             style={{
               background: "white",
-              color: "#f5576c",
+              color: "#af1f33a6",
               border: "none",
               padding: "6px 15px",
               borderRadius: "8px",
@@ -323,7 +323,7 @@ const Game: React.FC<GameProps> = ({ roomId, name }) => {
                 style={{
                   padding: "15px 40px",
                   fontSize: "18px",
-                  background: "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+                  background: "linear-gradient(135deg, #6adf0bd7 0%, #16bcda 100%)",
                   boxShadow: "0 5px 20px rgba(56, 239, 125, 0.4)"
                 }}
               >
@@ -387,7 +387,7 @@ const Game: React.FC<GameProps> = ({ roomId, name }) => {
           {/* Time Over Message */}
           {timeOverMessage && (
             <div style={{
-              background: "linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%)",
+              background: "linear-gradient(135deg, #5ee90d 0%, #e92643 100%)",
               color: "white",
               padding: "20px",
               borderRadius: "15px",

@@ -239,7 +239,7 @@ const Lobby: React.FC<LobbyProps> = ({ setRoomId, setInGame, setName }) => {
       </div>
 
       <div style={{
-        background: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+        background: "linear-gradient(135deg, #740d16 0%, #f09610 100%)",
         padding: "25px",
         borderRadius: "15px",
         color: "white",
@@ -278,7 +278,7 @@ const Lobby: React.FC<LobbyProps> = ({ setRoomId, setInGame, setName }) => {
             fontSize: "16px",
             fontWeight: "bold",
             background: "white",
-            color: "#f5576c",
+            color: "#93df19",
             border: "none",
             borderRadius: "10px",
             cursor: (localName && room) ? "pointer" : "not-allowed",
